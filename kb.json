@@ -1,0 +1,23 @@
+[
+    {
+      "q": ["refund", "refund policy", "money back", "return"],
+      "a": "Our refund policy: full refund within 7 days for unused services. For partial usage, we pro-rate. To start a refund, say “refund request” or press 1."
+    },
+    {
+      "q": ["pricing", "price", "cost", "fees"],
+      "a": "Pricing is transparent and usage-based. Most customers spend between $29 and $99 per month. I can send a quote by SMS."
+    },
+    {
+      "q": ["hours", "working hours", "support"],
+      "a": "We’re available 9 AM to 9 PM IST, 7 days a week. Priority support is 24×7."
+    },
+    {
+      "q": ["cancel", "cancellation", "terminate"],
+      "a": "You can cancel anytime from your dashboard. There’s no lock-in and no hidden fees."
+    },
+    {
+      "q": ["human", "agent", "talk to a person"],
+      "a": "Happy to connect you to a human. Please say “agent” or press 0, and I’ll transfer."
+    }
+  ]
+  
